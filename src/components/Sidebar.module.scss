@@ -1,0 +1,43 @@
+@use "../_variables.scss" as vars;
+
+.sidebar {
+  background-color: vars.$color-light-gray;
+  padding: 20px;
+}
+
+.searchContainer {
+  margin-bottom: 2rem;
+}
+
+.sectionTitle {
+  font-size: 1.125rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.searchInput {
+  width: 100%;
+  padding: 0.5rem;
+  border: 1px solid #ddd;
+  border-radius: 0.25rem;
+}
+
+.navList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.navItem {
+  margin-bottom: 10px;
+}
+
+.navLink {
+  text-decoration: none;
+  color: vars.$color-text-dark;
+  font-weight: bold;
+
+  &:hover {
+    color: vars.$color-primary;
+  }
+}

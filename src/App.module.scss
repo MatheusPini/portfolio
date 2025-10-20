@@ -1,0 +1,34 @@
+@use "./_variables.scss" as vars;
+
+.pageLayout {
+  display: grid;
+  grid-template-areas:
+    "header header header"
+    "sidebar main main"
+    "footer footer footer";
+  grid-template-rows: auto 1fr auto;
+  grid-template-columns: 250px 1fr;
+  height: 100vh;
+  background-color: vars.$color-background-light;
+}
+
+.header {
+  grid-area: header;
+}
+
+.sidebar {
+  grid-area: sidebar;
+}
+
+.main {
+  grid-area: main;
+  overflow-y: auto;
+}
+
+.footer {
+  grid-area: footer;
+  background-color: #1f2937;
+  color: #ffffff;
+  padding: 1rem;
+  text-align: center;
+}
